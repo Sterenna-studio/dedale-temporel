@@ -334,6 +334,24 @@ Ne demande pas à l'archiviste laquelle : il ne le sait pas non plus.`,
       signText: "Salle des Vignettes"
     },
 
+    {
+      id: "porte-marees",
+      name: "L’Horloge des marées",
+      type: "temporal",
+      folder: "marees",
+      redirectUrl: "https://nitro.sterenna.fr/dedale/marees/",
+      requireCode: true,
+      validCodes: ["maree", "marée", "marees", "marées", "la marée", "les marées"],
+      placeholder: "Le va-et-vient de la mer…",
+      riddleTitle: "L’Horloge des marées",
+      riddleText: "La Lune me soulève, le rivage me mesure. Haute ou basse, je reviens toujours. Qui suis-je ?",
+      hasNote: true,
+      noteText: "La Vigie appelle encore. Gardez le phare allumé.",
+      notePosition: { bottom: "24px", right: "24px", rotate: "-2deg" },
+      dialLabel: "☽",
+      signText: "L’Horloge des marées"
+    },
+
     // Porte verrouillée / grisée, purement décorative
     {
       id: "porte-condamnee-01",

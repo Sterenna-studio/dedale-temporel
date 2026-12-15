@@ -80,7 +80,7 @@ jobs:
           rsync -a --exclude='old.vers/' "$RELIQUES_SRC/" _site/reliques/
 
           # Salles-énigmes du scénario
-          for salle in briefing cartographie observatoire archive condamnee; do
+          for salle in briefing cartographie observatoire archive condamnee marees; do
             mkdir -p "_site/$salle"
             cp -r "$SALLES_SRC/$salle/." "_site/$salle/"
           done

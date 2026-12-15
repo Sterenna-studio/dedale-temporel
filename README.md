@@ -11,7 +11,7 @@ apps/
 ├── corridor/         # Couloir des portes temporelles (hub)      → /dedale/
 ├── spectrocrypt/     # SpectroCrypt (décrypteur audio)           → /dedale/portemachine/
 ├── imprimerie/       # Puzzle Imprimerie Médicale                → /dedale/reliques/
-├── salles/           # Salles-énigmes (briefing, cartographie, observatoire, archive, condamnee)
+├── salles/           # Salles-énigmes (briefing, cartographie, observatoire, archive, condamnee, marees)
 ├── steam-clicker-wl/ # Salle des Engrenages (idle clicker vapeur) → /dedale/steam-clicker/
 ├── WORKPLATE/        # Atelier de Calibration (carnets d'agent)  → /dedale/workplate/
 ├── dispersion/       # Chambre de Dispersion (réseau de tuyaux)  → /dedale/dispersion/
@@ -62,6 +62,7 @@ ou `deploy/**` — les `old.vers/` et le reste de `apps/panini/` en sont exclus.
 | Briefing · Cartographie · Observatoire · Archive · Couloir Bêta | `apps/salles/<salle>` | `/dedale/<salle>/` |
 | Salle des Engrenages | `apps/steam-clicker-wl` (hors `old.vers/`) | `/dedale/steam-clicker/` |
 | Atelier de Calibration | `apps/WORKPLATE` | `/dedale/workplate/` |
+| L’Horloge des marées | apps/salles/marees | /dedale/marees/ |
 | Chambre de Dispersion | `apps/dispersion` (`index.html` seul) | `/dedale/dispersion/` |
 | Salle des Vignettes | `apps/panini/steam_panini_hub_v2` | `/dedale/panini/` |
 
