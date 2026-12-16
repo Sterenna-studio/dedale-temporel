@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L’Horloge des marées · Dédale Temporel</title>
+<link rel="stylesheet" href="style.css">
+<header><a href="../../corridor/" id="back">‹ &nbsp; Couloir</a><span>✦ &nbsp; Dédale Temporel</span><button id="sound" aria-pressed="false">Son · non</button></header>
+<main>
+<section id="instrument" aria-label="Horloge à trois couronnes">
+<svg viewBox="-305 -305 610 610" role="img" aria-label="Trois couronnes autour d’un navire. Le repère fixe est en haut.">
+<defs>
+ <linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#67391d"/><stop offset=".23" stop-color="#ffe4a3"/><stop offset=".44" stop-color="#98572c"/><stop offset=".7" stop-color="#f8c67f"/><stop offset="1" stop-color="#61331b"/></linearGradient>
+ <radialGradient id="sea" cy=".7" r=".75"><stop stop-color="#5abcb4"/><stop offset=".55" stop-color="#174452"/><stop offset="1" stop-color="#04121e"/></radialGradient>
+ <clipPath id="glass"><circle r="112"/></clipPath>
+</defs>
+<g id="frame"></g><g id="rings"></g>
+<circle r="114" fill="url(#sea)" stroke="url(#gold)" stroke-width="6"/>
+<g clip-path="url(#glass)">
+<g id="stars"></g>
+<circle cx="35" cy="-48" r="25" fill="#ffe5ae" class="glow"/>
+<g id="ship" stroke="#180f0c" stroke-linejoin="round">
+<path fill="#10212a" d="M-65 19L-29 25H31L68 14L44 39H-43Z"/>
+<path stroke="#e5aa66" fill="none" d="M-57 26Q0 41 59 23"/>
+<path d="M-11 25V-67M-42 23V-31M25 25V-38M-65 19L-80 11" stroke-width="3"/>
+<path fill="#eac88d" d="M-8 -55 Q19 -38 20 -20 L-8 -24Z M-8 -21 Q17 -17 22 17 L-8 12Z M-15 -54 Q-18 -26 -39 -16 L-15 -24Z M-15 -20 L-15 17 L-42 13 Q-23 2 -15 -20 M28 -31 Q47 -7 61 10 L28 16Z M-45 -25 L-45 12 L-65 13Z"/>
+<path fill="#ff7145" d="M-11 -67L-39 -61L-11 -56Z"/>
+</g>
+<g id="waves"></g></g>
+<path d="M-16 -297H16L0 -267Z" fill="#fff1bc" class="glow"/>
+</svg>
+</section>
+<article>
+<div class="eyebrow">Bureau des naufrages &nbsp; / &nbsp; 1897</div>
+<h1>L’Horloge<br><i>des marées</i></h1>
+<div id="progress"></div>
+<div aria-live="polite"><h2 id="chapter"></h2><p id="story"></p></div>
+<div id="play">
+<p class="goal">Ramenez les trois losanges sous la flèche de midi.</p>
+<div id="controls"></div>
+<div class="tools"><button id="hint">Indice</button><button id="reset">Recaler cette veille</button></div>
+<p id="advice" role="status"></p>
+</div>
+<button id="next" hidden></button>
+</article>
+</main>
+<script src="game.js"></script>
+</html>
